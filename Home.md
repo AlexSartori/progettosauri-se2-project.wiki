@@ -1,8 +1,8 @@
 # progettosauri-se2-project wiki
 
 #### Useful links
-- ~Documentation on Apiary~
-- ~Heroku~
+- [Documentation on Apiary](https://progettosauri.docs.apiary.io)
+- [Heroku](https://progettosauri-se2-project.herokuapp.com/)
 - [Github repository](https://github.com/AlexSartori/progettosauri-se2-project)
 
 #### Members of Progettosauri
